@@ -7,3 +7,12 @@ def fibs(num)
   end
   res
 end
+
+def fibs_rec(num)
+  return [] if num == 0
+  return [0] if num == 1
+  return [0, 1] if num == 2
+
+  res = fibs_rec(num - 1)
+  res << (res[res.length - 1] + res[res.length - 2])
+end
